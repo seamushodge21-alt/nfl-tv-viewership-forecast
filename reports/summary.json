@@ -1,0 +1,42 @@
+{
+  "interval_log_q10": -0.22177257005401874,
+  "interval_log_q90": 0.19093577703701037,
+  "p10_p90_coverage_2021": 0.7857142857142857,
+  "ridge_alpha": 1.743328822199989,
+  "standardized_ridge_coefficients": {
+    "slot_London": -0.1427,
+    "net_nfl_network_only": -0.1284,
+    "slot_Sat_or_holiday": -0.0677,
+    "slot_TNF": -0.0371,
+    "week": -0.0307,
+    "slot_MNF": -0.017,
+    "net_cable_espn": -0.0149,
+    "slot_level_prev": -0.011,
+    "wpct_sum": -0.0105,
+    "div_game": -0.0011,
+    "total_line": 0.0091,
+    "christmas": 0.0123,
+    "abs_spread": 0.0222,
+    "late_season": 0.0281,
+    "slot_Kickoff": 0.0332,
+    "team_draw": 0.055,
+    "slot_SNF": 0.0691,
+    "wpct_min": 0.0864,
+    "net_broadcast": 0.099,
+    "slot_Thanksgiving": 0.1228
+  },
+  "team_draw_entering_2021_top5": {
+    "DAL": 0.135,
+    "NE": 0.105,
+    "KC": 0.089,
+    "SEA": 0.056,
+    "LAC": 0.046
+  },
+  "team_draw_entering_2021_bottom5": {
+    "JAX": -0.221,
+    "NYJ": -0.176,
+    "CIN": -0.15,
+    "MIA": -0.139,
+    "DEN": -0.117
+  }
+}

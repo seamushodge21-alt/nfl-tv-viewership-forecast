@@ -1,0 +1,5 @@
+plan,units_to_guarantees,campaigns_short,shortfall_M_impr,guaranteed_rev_$M,scatter_rev_$M,total_rev_$M,makegood_liability_$M
+naive,619.5,1,16.5,498.66,205.02,703.68,0.74
+p50,563.3,5,387.8,482.06,225.77,707.84,17.34
+p30,634.2,0,0.0,499.4,182.25,681.65,0.0
+p10,710.2,0,0.0,499.4,152.99,652.39,0.0
